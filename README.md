@@ -31,6 +31,10 @@ Each research area includes a README so its intended use remains visible before 
 - **Mendelian randomization / 孟德尔随机化:** source documentation, instrument selection, harmonization, sensitivity analyses, and reporting.
 - **NHANES:** cycle documentation, variable mapping, eligibility, complex survey design, weighting, and disclosure-aware reporting.
 
+## Project templates / 项目模板
+
+- [Gastric cancer invasion phenotype and postoperative recurrence / 胃癌侵袭表型与术后复发](research-protocols/projects/gastric-cancer/gc-invasion-recurrence/readme.md) — draft protocol, data dictionary, screening log, analysis entry point, and output review instructions.
+
 ## Recommended workflow / 建议流程
 
 1. Copy [the protocol template](research-protocols/protocol-template.md) into the relevant project folder and complete it before analysis.

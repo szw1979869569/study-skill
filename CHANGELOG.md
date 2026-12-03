@@ -4,6 +4,10 @@ All notable changes are documented here. Dates use ISO 8601 (`YYYY-MM-DD`). Cate
 
 ## [Unreleased]
 
+### Added
+
+- Gastric cancer invasion phenotype and postoperative recurrence project templates for protocol, variable mapping, literature screening, analysis, and results review.
+
 ## [0.1.0] - 2026-11-02
 
 ### Added
